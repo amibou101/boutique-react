@@ -136,3 +136,7 @@ body {
   font-size: 18px;
   font-weight: bold;
 }
+.card h3 {
+  line-height: 1.2;
+  min-height: 2.4em;
+}
